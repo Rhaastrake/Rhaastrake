@@ -58,7 +58,7 @@ I'm a 25-year-old self-taught student, comfortable on both sides of the machine
 [![license](https://img.shields.io/npm/l/nibula?color=blue)](https://github.com/Rhaastrake/Nibula/blob/main/LICENSE)
 [![stars](https://img.shields.io/github/stars/Rhaastrake/Nibula?style=flat&logo=github)](https://github.com/Rhaastrake/Nibula/stargazers)
 
-My main project: a beginner-friendly static site generator built on Eleventy.
+My main project: a beginner-friendly static site scaffolder built on Eleventy.
 It stays close to vanilla HTML, CSS and JS, ships an interactive CLI for page
 management, and lets you pick a Node/PHP backend at scaffold time. The goal is that you work on your site, not on its configuration.
 
