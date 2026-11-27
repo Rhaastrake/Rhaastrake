@@ -1,6 +1,6 @@
 # Hi, I'm Michele 👋
 
-I'm a 24-year-old self-taught student, comfortable on both sides of the machine
+I'm a 25-year-old self-taught student, comfortable on both sides of the machine
 
 [![Discord](https://img.shields.io/badge/rhaastrake-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
 
